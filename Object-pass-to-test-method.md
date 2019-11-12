@@ -2,7 +2,7 @@
 
         [DataTestMethod]
         [DynamicData(nameof(GetDataForCreateNewJuice), DynamicDataSourceType.Method)]
-        public void CreateNewJuice_SixPerson_TwelveFruits(Order order)
+        public void CreateNewJuice_SixPerson_TwelveFruits(Order order) //<---
         {
             //Arrange
             //Order order = new Order { NumberOfPeople = 7, NumberOfPeopleNotInterest = 3 };
@@ -14,7 +14,7 @@
             //Assert
             Assert.AreEqual(original.NumberOfFruit, 12);
         }
-        public static IEnumerable<object[]> GetDataForCreateNewJuice()
+        public static IEnumerable<object[]> GetDataForCreateNewJuice() //<--- source
         {
             yield return new object[] { new Order { NumberOfPeople = 7, NumberOfPeopleNotInterest = 3 } };
             yield return new object[] { new Order { NumberOfPeople = 7, NumberOfPeopleNotInterest = 1 } };
