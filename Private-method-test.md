@@ -1,4 +1,4 @@
-We can use PrivateAccessor class example.
+We can use PrivateAccessor class [Example](https://github.com/mdzzaman/Unit-Test-CSharp/blob/master/WebApi/WebApi.Test/JuiceBuilderTest.cs#L55).
 Where **GetNumberOfPeople** is private method
 
             //Arrange
@@ -7,7 +7,7 @@ Where **GetNumberOfPeople** is private method
             var target = new PrivateAccessor(new JuiceBuilder(manual));
 
             //Act
-            var original = target.CallMethod("**_GetNumberOfPeople_**", order);
+            var original = target.CallMethod("GetNumberOfPeople", order);
 
             //Assert
             Assert.AreEqual(original, 50);
