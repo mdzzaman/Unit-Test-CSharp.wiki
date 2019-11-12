@@ -1,4 +1,4 @@
-We can use PrivateAccessor class [Example](https://github.com/mdzzaman/Unit-Test-CSharp/blob/master/WebApi/WebApi.Test/JuiceBuilderTest.cs#L55).
+We can use PrivateAccessor class [Example](https://github.com/mdzzaman/Unit-Test-CSharp/blob/master/WebApi/WebApi.Test/JuiceBuilderTest.cs#L63).
 Where **GetNumberOfPeople** is private method
 
             //Arrange
